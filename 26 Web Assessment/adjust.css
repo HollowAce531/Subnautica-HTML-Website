@@ -1,0 +1,145 @@
+@import url(https://fonts.googleapis.com/css2?family=Days+One&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap);
+
+.background {
+  background-image: url(Photos/lifepodmain.webp);
+  background-size: cover;
+  background-repeat: repeat-x;
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+}
+.navbar {
+    background-color: rgba(21, 45, 104, 0.5);
+    font-family: "Days One", sans-serif;
+    top: 0;
+    right: 0;
+    width: 100%;
+    padding: 16px;
+    position: absolute;
+    z-index: 1;
+}
+.main {
+  text-decoration: none;
+  top: 0;
+  padding-top: 14px;
+  padding-left: 28px;
+  font-size: 18px;
+  position: absolute;
+  color: white;
+}
+.dropbtnA {
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    text-decoration: none;
+    color: white;
+    top: 0;
+    padding-right: 28px;
+  }
+.dropbtnB {
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    text-decoration: none;
+    color: white;
+    top: 0;
+  }
+  .dropdownA {
+    position: relative;
+    float: right;
+  }
+  .dropdownB {
+    position: relative;
+    float: right;
+  }
+  .dropdown-contentA {
+    display: none;
+    position: absolute;
+    background-color: #f18700;
+    min-width: 160px;
+    box-shadow: 0px 8px 14px 0px rgba(0,0,0,0.2);
+    z-index: 2;
+  }
+  .dropdown-contentB {
+    display: none;
+    position: absolute;
+    background-color: #f18700;
+    min-width: 160px;
+    box-shadow: 0px 8px 14px 0px rgba(0,0,0,0.2);
+    z-index: 2;
+  }
+  .dropdown-contentA a {
+    color: #fffd70;
+    padding: 12px 14px;
+    text-decoration: none;
+    display: block;
+  }
+  .dropdown-contentB a {
+    color: #fffd70;
+    padding: 12px 14px;
+    text-decoration: none;
+    display: block;
+  }
+  .dropdown-contentA a:hover {background-color: #fad76b;}
+  .dropdownA:hover .dropdown-contentA {display: block;}
+  .dropdownA:hover .dropbtnA {background-color: #357efd;}
+  .dropdown-contentB a:hover {background-color: #fad76b;}
+  .dropdownB:hover .dropdown-contentB {display: block;}
+  .dropdownB:hover .dropbtnB {background-color: #357efd;}
+
+  .page {
+    width: 70%;
+    background-image: linear-gradient(to top, #022d81 0%, #5d93c0 100%);
+    position: absolute;
+    top: 84px;
+    left: 15%;
+    color: white;
+    font-family: "Inter", sans-serif;
+  }
+  .page p {
+    padding-left: 20px;
+    line-height: 1.5;
+  }
+  .page h2 {
+    padding-left: 20px;
+    font-family: "Days One", sans-serif;
+  }
+  .page a:link {
+    color: #6CAAFF;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  .page a:visited {
+    color: #6CAAFF;
+    background-color: transparent;
+    text-decoration: none;
+  }
+  .page a:hover {
+    color: #00c7cf;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  .page a:active {
+    color:#00c7cf;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+  .linker {
+    padding-right: 10%;
+    padding-left: 10%;
+  }
+  .page h3 {
+    text-align: center;
+    font-family: "Days One", sans-serif;
+  }
+  .page img {
+    float: right;
+    margin: 2%;
+    padding-left: 12px;
+    width: 35%;
+  }
+  
